@@ -1,0 +1,152 @@
+Game 5582: LSU 34, Lions 22
+The score before each play is shown LSU first.
+
+Q1 14:52    0-0  2019 LSU    1&10 at own 20     Lanard Fournette runs for 1
+Q1 14:09    0-0  2019 LSU    2&9 at own 21      Joe Burrow to Justin Jefferson for 2
+Q1 13:19    0-0  2019 LSU    3&7 at own 23      Joe Burrow scrambles for 6
+Q1 12:47    0-0  2019 LSU    4&1 at own 29      punts, net 48
+Q1 12:41    0-0  2008 Lions  1&10 at own 23     Dan Orlovsky incomplete to Shaun McDonald
+Q1 12:36    0-0  2008 Lions  2&10 at own 23     Kevin Smith runs for 18
+Q1 11:51    0-0  2008 Lions  1&10 at own 41     Rudi Johnson runs for 1
+Q1 11:06    0-0  2008 Lions  2&9 at own 42      Dan Orlovsky to Roy Williams for 7
+Q1 10:44    0-0  2008 Lions  3&2 at own 49      Dan Orlovsky to Casey Fitzsimmons for -2
+Q1 10:11    0-0  2008 Lions  4&4 at own 47      punts, net 39
+Q1  9:59    0-0  2019 LSU    1&10 at own 14     Joe Burrow to Ja'Marr Chase for 21
+Q1  9:17    0-0  2019 LSU    1&10 at own 35     Clyde Edwards-Helaire runs for 5
+Q1  8:34    0-0  2019 LSU    2&5 at own 40      Joe Burrow scrambles for 11
+Q1  7:50    0-0  2019 LSU    1&10 at opp 49     Clyde Edwards-Helaire runs for 6
+Q1  7:31    0-0  2019 LSU    2&4 at opp 43      Joe Burrow to Ja'Marr Chase for 18
+Q1  7:09    0-0  2019 LSU    1&10 at opp 25     John Emery Jr. runs for 1
+Q1  6:30    0-0  2019 LSU    2&9 at opp 24      Joe Burrow to Derrick Dillon for 10
+Q1  5:45    0-0  2019 LSU    1&10 at opp 14     Joe Burrow to Clyde Edwards-Helaire for 14, TOUCHDOWN
+Q1  5:40    7-0  2008 Lions  1&10 at own 20     Kevin Smith runs for 15
+Q1  5:01    7-0  2008 Lions  1&10 at own 35     Dan Orlovsky incomplete to Calvin Johnson
+Q1  4:56    7-0  2008 Lions  2&10 at own 35     Kevin Smith runs for 9
+Q1  4:09    7-0  2008 Lions  3&1 at own 44      penalty on the defense, 4 yards
+Q1  3:45    7-0  2008 Lions  1&10 at own 48     Kevin Smith runs for 4
+Q1  3:10    7-0  2008 Lions  2&6 at opp 48      Kevin Smith runs for 11
+Q1  3:10    7-0  2008 Lions  1&10 at opp 37     Dan Orlovsky incomplete to Shaun McDonald
+Q1  3:05    7-0  2008 Lions  2&10 at opp 37     Dan Orlovsky to Roy Williams for 8
+Q1  2:33    7-0  2008 Lions  3&2 at opp 29      Dan Orlovsky incomplete to Casey Fitzsimmons
+Q1  2:28    7-0  2008 Lions  4&2 at opp 29      Jason Hanson 46-yard field goal GOOD
+Q1  2:17    7-3  2019 LSU    1&10 at own 20     Joe Burrow to Terrace Marshall Jr. for 80, TOUCHDOWN
+Q1  2:08   14-3  2008 Lions  1&10 at own 25     Kevin Smith runs for 4
+Q1  1:40   14-3  2008 Lions  2&6 at own 29      Dan Orlovsky to Calvin Johnson for 16
+Q1  1:24   14-3  2008 Lions  1&10 at own 45     Dan Orlovsky to Michael Gaines for 1
+Q1  0:55   14-3  2008 Lions  2&9 at own 46      Dan Orlovsky incomplete to Calvin Johnson, broken up by Glen Logan
+Q1  0:49   14-3  2008 Lions  3&9 at own 46      Dan Orlovsky incomplete to Calvin Johnson, broken up by JaCoby Stevens
+Q1  0:43   14-3  2008 Lions  4&9 at own 46      punts, net 34
+Q1  0:30   14-3  2019 LSU    1&10 at own 20     Lanard Fournette runs for 0
+Q2 14:51   14-3  2019 LSU    2&10 at own 20     Joe Burrow to Justin Jefferson for 4
+Q2 14:23   14-3  2019 LSU    3&6 at own 24      Joe Burrow to Ja'Marr Chase for 6
+Q2 13:42   14-3  2019 LSU    1&10 at own 30     Clyde Edwards-Helaire runs for 4
+Q2 13:42   14-3  2019 LSU    1&10 at own 30     Clyde Edwards-Helaire FUMBLES, forced by Kalvin Pearson
+Q2 12:59   14-3  2008 Lions  1&10 at opp 34     Rudi Johnson runs for 3
+Q2 12:19   14-3  2008 Lions  2&7 at opp 31      Dan Orlovsky scrambles for 6
+Q2 11:44   14-3  2008 Lions  3&1 at opp 25      Rudi Johnson runs for 1
+Q2 11:10   14-3  2008 Lions  1&10 at opp 24     Kevin Smith runs for 4
+Q2 10:41   14-3  2008 Lions  2&6 at opp 20      Dan Orlovsky to Roy Williams for 4
+Q2 10:00   14-3  2008 Lions  3&2 at opp 16      penalty on the offense, 5 yards
+Q2  9:51   14-3  2008 Lions  3&7 at opp 21      Dan Orlovsky incomplete to Mike Furrey
+Q2  9:46   14-3  2008 Lions  4&7 at opp 21      Jason Hanson 38-yard field goal GOOD
+Q2  9:38   14-6  2019 LSU    1&10 at opp 45     Clyde Edwards-Helaire runs for 2
+Q2  9:17   14-6  2019 LSU    2&8 at opp 43      Clyde Edwards-Helaire runs for 7
+Q2  8:39   14-6  2019 LSU    3&1 at opp 36      Clyde Edwards-Helaire runs for 9
+Q2  7:52   14-6  2019 LSU    1&10 at opp 27     Joe Burrow incomplete to Terrace Marshall Jr.
+Q2  7:46   14-6  2019 LSU    2&10 at opp 27     Tyrion Davis-Price runs for 2
+Q2  7:06   14-6  2019 LSU    3&8 at opp 25      Joe Burrow to Thaddeus Moss for -4
+Q2  6:36   14-6  2019 LSU    4&12 at opp 29     Cade York 46-yard field goal GOOD
+Q2  6:27   17-6  2008 Lions  1&10 at own 31     Kevin Smith runs for 11
+Q2  5:46   17-6  2008 Lions  1&10 at own 42     Kevin Smith runs for 1
+Q2  5:09   17-6  2008 Lions  2&9 at own 43      Dan Orlovsky incomplete to Michael Gaines
+Q2  5:04   17-6  2008 Lions  3&9 at own 43      Dan Orlovsky to Mike Furrey for 36
+Q2  4:28   17-6  2008 Lions  1&10 at opp 21     Dan Orlovsky incomplete to Roy Williams, broken up by Kristian Fulton
+Q2  4:24   17-6  2008 Lions  2&10 at opp 21     Dan Orlovsky to Casey Fitzsimmons for 2
+Q2  3:54   17-6  2008 Lions  3&8 at opp 19      Dan Orlovsky incomplete to Calvin Johnson, broken up by Kristian Fulton
+Q2  3:49   17-6  2008 Lions  4&8 at opp 19      Jason Hanson 36-yard field goal GOOD
+Q2  3:36   17-9  2019 LSU    1&10 at opp 41     Tyrion Davis-Price runs for -3
+Q2  2:57   17-9  2019 LSU    2&13 at opp 44     Clyde Edwards-Helaire runs for 10
+Q2  2:19   17-9  2019 LSU    3&3 at opp 34      Joe Burrow scrambles for 4
+Q2  1:43   17-9  2019 LSU    1&10 at opp 30     Joe Burrow to Clyde Edwards-Helaire for 6
+Q2  1:11   17-9  2019 LSU    2&4 at opp 24      Joe Burrow to Justin Jefferson for 11
+Q2  0:49   17-9  2019 LSU    1&10 at opp 13     Joe Burrow to Justin Jefferson for 8
+Q2  0:22   17-9  2019 LSU    2&2 at opp 5       Clyde Edwards-Helaire runs for 2
+Q2  0:17   17-9  2019 LSU    1&3 at opp 3       Joe Burrow to Justin Jefferson for 3, TOUCHDOWN
+Q2  0:05   24-9  2008 Lions  1&10 at own 35     Dan Orlovsky incomplete to Calvin Johnson, broken up by Andre Anthony
+Q3 14:56   24-9  2008 Lions  1&10 at own 33     Dan Orlovsky incomplete to John Standeford, broken up by Kristian Fulton
+Q3 14:52   24-9  2008 Lions  2&10 at own 33     Dan Orlovsky to Brandon Middleton for 4
+Q3 14:13   24-9  2008 Lions  3&6 at own 37      Dan Orlovsky INTERCEPTED by Rashard Lawrence
+Q3 14:04   24-9  2019 LSU    1&10 at opp 38     Clyde Edwards-Helaire runs for 2
+Q3 13:46   24-9  2019 LSU    2&8 at opp 36      Clyde Edwards-Helaire runs for 1
+Q3 13:03   24-9  2019 LSU    3&7 at opp 35      Clyde Edwards-Helaire runs for 3
+Q3 12:25   24-9  2019 LSU    4&4 at opp 32      Cade York 49-yard field goal GOOD
+Q3 12:12   27-9  2008 Lions  1&10 at own 43     Kevin Smith runs for 5
+Q3 11:41   27-9  2008 Lions  2&5 at own 48      Dan Orlovsky INTERCEPTED by JaCoby Stevens
+Q3 11:31   27-9  2019 LSU    1&10 at midfield   Joe Burrow to Terrace Marshall Jr. for 6
+Q3 10:41   27-9  2019 LSU    2&4 at opp 44      Clyde Edwards-Helaire runs for 9
+Q3 10:15   27-9  2019 LSU    1&10 at opp 35     Clyde Edwards-Helaire runs for 5
+Q3  9:31   27-9  2019 LSU    2&5 at opp 30      penalty on the offense, 10 yards
+Q3  9:31   27-9  2019 LSU    2&15 at opp 40     Joe Burrow to Ja'Marr Chase for 7
+Q3  9:31   27-9  2019 LSU    3&8 at opp 33      Joe Burrow to Ja'Marr Chase for 6
+Q3  8:47   27-9  2019 LSU    4&2 at opp 27      Cade York 44-yard field goal missed
+Q3  8:43   27-9  2008 Lions  1&10 at own 34     Dan Orlovsky to Kevin Smith for 7
+Q3  7:59   27-9  2008 Lions  2&3 at own 41      Kevin Smith runs for 24
+Q3  7:17   27-9  2008 Lions  1&10 at opp 35     Dan Orlovsky to Casey Fitzsimmons for 11
+Q3  6:47   27-9  2008 Lions  1&10 at opp 24     Kevin Smith runs for 3
+Q3  6:08   27-9  2008 Lions  2&7 at opp 21      Kevin Smith runs for 0
+Q3  5:28   27-9  2008 Lions  3&7 at opp 21      Dan Orlovsky to Michael Gaines for 2
+Q3  4:57   27-9  2008 Lions  4&5 at opp 19      Jason Hanson 36-yard field goal GOOD
+Q3  4:44  27-12  2019 LSU    1&10 at own 11     Joe Burrow incomplete to Terrace Marshall Jr., broken up by Ernie Sims
+Q3  4:38  27-12  2019 LSU    2&10 at own 11     Joe Burrow incomplete to Terrace Marshall Jr.
+Q3  4:33  27-12  2019 LSU    3&10 at own 11     Joe Burrow incomplete to Terrace Marshall Jr., broken up by Ryan Nece
+Q3  4:25  27-12  2019 LSU    4&10 at own 11     punts, net 18
+Q3  4:17  27-12  2008 Lions  1&10 at opp 29     Dan Orlovsky incomplete to Shaun McDonald, broken up by Patrick Queen
+Q3  4:11  27-12  2008 Lions  2&10 at opp 29     Dan Orlovsky incomplete to Calvin Johnson
+Q3  4:03  27-12  2008 Lions  3&10 at opp 29     Dan Orlovsky incomplete to Roy Williams, broken up by Derek Stingley Jr.
+Q3  4:01  27-12  2008 Lions  4&10 at opp 29     Jason Hanson 46-yard field goal GOOD
+Q3  3:49  27-15  2019 LSU    1&10 at own 38     Clyde Edwards-Helaire runs for 9
+Q3  3:14  27-15  2019 LSU    2&1 at own 47      Joe Burrow incomplete to Thaddeus Moss
+Q3  3:06  27-15  2019 LSU    3&1 at own 47      Clyde Edwards-Helaire runs for 0
+Q3  2:23  27-15  2019 LSU    4&1 at own 47      Tyrion Davis-Price runs for 3
+Q3  1:51  27-15  2019 LSU    1&10 at midfield   Joe Burrow to Justin Jefferson for 11
+Q3  1:04  27-15  2019 LSU    1&10 at opp 39     Joe Burrow to Racey McMath for 5
+Q3  0:20  27-15  2019 LSU    2&5 at opp 34      Clyde Edwards-Helaire runs for 1
+Q4 14:49  27-15  2019 LSU    3&4 at opp 33      Joe Burrow scrambles for 13
+Q4 14:06  27-15  2019 LSU    1&10 at opp 20     Joe Burrow to Justin Jefferson for 9
+Q4 14:00  27-15  2019 LSU    2&1 at opp 11      Tyrion Davis-Price runs for -1
+Q4 13:24  27-15  2019 LSU    3&2 at opp 12      Joe Burrow to Ja'Marr Chase for 12, TOUCHDOWN
+Q4 13:13  34-15  2008 Lions  1&10 at own 16     Dan Orlovsky to Calvin Johnson for 40
+Q4 12:30  34-15  2008 Lions  1&10 at opp 44     Dan Orlovsky incomplete to Shaun McDonald, broken up by Kristian Fulton
+Q4 12:25  34-15  2008 Lions  2&10 at opp 44     Dan Orlovsky sacked by Marcel Brooks for 6
+Q4 11:56  34-15  2008 Lions  3&16 at midfield   Dan Orlovsky to Michael Gaines for 19
+Q4 11:16  34-15  2008 Lions  1&10 at opp 31     Dan Orlovsky to John Standeford for 6
+Q4 11:02  34-15  2008 Lions  2&4 at opp 25      Rudi Johnson runs for 5
+Q4 10:35  34-15  2008 Lions  1&10 at opp 20     Kevin Smith runs for 4
+Q4 10:04  34-15  2008 Lions  2&6 at opp 16      Kevin Smith runs for -1
+Q4  9:24  34-15  2008 Lions  3&7 at opp 17      penalty on the defense, 5 yards
+Q4  9:01  34-15  2008 Lions  3&2 at opp 12      Kevin Smith runs for 4
+Q4  8:31  34-15  2008 Lions  1&8 at opp 8       Dan Orlovsky to Michael Gaines for 8, TOUCHDOWN
+Q4  8:19  34-22  2019 LSU    1&10 at own 30     Clyde Edwards-Helaire runs for -2
+Q4  7:36  34-22  2019 LSU    2&12 at own 28     Joe Burrow to Justin Jefferson for 10
+Q4  7:14  34-22  2019 LSU    3&2 at own 38      Joe Burrow incomplete to Justin Jefferson
+Q4  7:05  34-22  2019 LSU    4&2 at own 38      punts, net 44
+Q4  6:56  34-22  2008 Lions  1&10 at own 18     penalty on the defense, 5 yards
+Q4  6:25  34-22  2008 Lions  1&10 at own 23     Dan Orlovsky incomplete to Kevin Smith, broken up by Derek Stingley Jr.
+Q4  6:18  34-22  2008 Lions  2&10 at own 23     Dan Orlovsky incomplete to Jerome Felton
+Q4  6:12  34-22  2008 Lions  3&10 at own 23     Kevin Smith runs for 7
+Q4  5:35  34-22  2008 Lions  4&3 at own 30      punts, net 43
+Q4  5:23  34-22  2019 LSU    1&10 at own 27     Tyrion Davis-Price runs for 6
+Q4  4:42  34-22  2019 LSU    2&4 at own 33      Clyde Edwards-Helaire runs for 0
+Q4  4:03  34-22  2019 LSU    3&4 at own 33      Joe Burrow incomplete to Clyde Edwards-Helaire, broken up by Corey Smith
+Q4  3:53  34-22  2019 LSU    4&4 at own 33      punts, net 32
+Q4  3:41  34-22  2008 Lions  1&10 at own 35     Dan Orlovsky incomplete to Kevin Smith, broken up by Derek Stingley Jr.
+Q4  3:34  34-22  2008 Lions  2&10 at own 35     Dan Orlovsky to Shaun McDonald for 8
+Q4  3:08  34-22  2008 Lions  3&2 at own 43      Kevin Smith runs for 2
+Q4  2:44  34-22  2008 Lions  1&10 at own 45     Dan Orlovsky to Michael Gaines for 28
+Q4  2:16  34-22  2008 Lions  1&10 at opp 27     Dan Orlovsky incomplete to Casey Fitzsimmons
+Q4  2:12  34-22  2008 Lions  2&10 at opp 27     Dan Orlovsky incomplete to Calvin Johnson
+Q4  2:07  34-22  2008 Lions  3&10 at opp 27     Dan Orlovsky incomplete to Kevin Smith, broken up by Glen Logan
+Q4  2:02  34-22  2008 Lions  4&10 at opp 27     Dan Orlovsky INTERCEPTED by JaCoby Stevens
+Q4  1:57  34-22  2019 LSU    1&10 at own 18     Tyrion Davis-Price runs for 6
+Q4  1:15  34-22  2019 LSU    2&4 at own 24      kneels
+Q4  0:35  34-22  2019 LSU    3&4 at own 24      kneels
